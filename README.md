@@ -74,7 +74,7 @@ My home and Тосгон (a warehouse workbook, whose own scripts are not in thi
 
 This is a cleaned copy of a private repository, published with my family's consent: spreadsheet and folder IDs are
 placeholders, account addresses are made up, and no business data (stock sheets, prices) is included. The one screenshot above shows five product lines of a single day and the photo of one handwritten slip, shown with my family's consent.
-All rights reserved; please ask before reusing the code.
+The code is released under the [MIT License](LICENSE). The screenshot and the shop's own names are not part of the licence.
 
 ---
 
