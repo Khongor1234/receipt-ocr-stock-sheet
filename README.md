@@ -73,7 +73,8 @@ My home and Тосгон (a warehouse workbook, whose own scripts are not in thi
 ## About this copy
 
 This is a cleaned copy of a private repository, published with my family's consent: spreadsheet and folder IDs are
-placeholders, account addresses are made up, and no business data (stock sheets, prices) is included. The one screenshot above shows five product lines of a single day and the photo of one handwritten slip, shown with my family's consent.
+placeholders, account addresses are made up, and no business data (stock sheets, prices) is included. The one screenshot
+above (five product lines of a single day and one handwritten slip) is shown with their consent as well.
 The code is released under the [MIT License](LICENSE). The screenshot and the shop's own names are not part of the licence.
 
 ---
@@ -93,8 +94,6 @@ Gemini が品名・数量・日付を読み取り、約580品目の商品マス�
 - 約1,600件の自動テスト（Spreadsheet・Drive・Gemini はフェイクで検証）、試運転モード（`DRY_RUN`）
 
 ポートフォリオ（実際の画面の動画つき）: https://khongor-portfolio.vercel.app/
-
-実際の確認シート（左が撮影した伝票、右がAIの読み取り結果と、母が押すチェックボックス）は、上の画像のとおりです。
 
 このリポジトリは非公開リポジトリから家族の了承を得て公開したものです。スプレッドシートやフォルダのIDは置き換え、
 アカウントのアドレスは架空のものにし、在庫表・価格などの業務データは含めていません。冒頭の画面写真は、ある1日の5行と手書き伝票1枚だけで、家族の了承を得て載せています。

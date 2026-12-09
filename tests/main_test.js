@@ -462,8 +462,9 @@ ok(state.triggers.map(t => t.getHandlerFunction()).sort().join() === "onInstantC
   ss.sheets.forEach(x => { x.reads = 0; });
   const r = rowOf(P(21), "B 8"); P(21).cell(r, 4).v = 444; state.editEvent = { range: P(21).getRange(r, 4) }; run(false, "onSheetEdit(editEvent)"); state.editEvent = undefined;
   ok([22, 23, 24].every(n => P(n).cell(rowOf(P(n), "B 8"), 4).v === 444), "a price changed in November reaches the sheets up to December");
-  const readSheets = ss.sheets.filter(x => x.reads > 0 && !x.name.startsWith("_")).map(x => x.name);
-  eq(readSheets, [21, 22, 23, 24].map(N), "only those 4 sheets were read, not all 48");
+  // the count sheet ("тооллого") follows the product list on purpose (refreshCountSheets), so it may be read too
+  const readSheets = ss.sheets.filter(x => x.reads > 0 && !x.name.startsWith("_") && !x.name.endsWith("тооллого")).map(x => x.name);
+  eq(readSheets, [21, 22, 23, 24].map(N), "only those 4 period sheets were read, not all 48");
   ok(P(4).cell(rowOf(P(4), "B 7"), 4).v === 150, "(a change waiting on an earlier sheet is not touched by it)");
   run(false, "runBackgroundJobs()"); ok(P(4).cell(rowOf(P(4), "B 7"), 4).v === 333 && P(20).cell(rowOf(P(20), "B 7"), 4).v === 333, "the hourly job carries whatever an instant run did not look at");
 }

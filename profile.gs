@@ -45,10 +45,7 @@ const CARRY_FROM_BALANCE = false;
 // Sheets whose count column (AK) holds balances copied by hand when the half-month was closed, not
 // a count (Соронзон was not counted 2026-04-01 to 08-15): the next sheet's opening balance follows
 // the computed final balance, so goods typed in after the copy are carried too.
-// Empty for now (the owner, 2026-10-23): Соронзон 4/15-8/15 already have count = final balance,
-// except four products whose negative balance is to stay where it is, not be carried on. The
-// list was: 'Sor/2026/4/15', 'Sor/2026/4/30', 'Sor/2026/5/15', 'Sor/2026/5/31', 'Sor/2026/6/15',
-// 'Sor/2026/6/30', 'Sor/2026/7/15', 'Sor/2026/7/31', 'Sor/2026/8/15'.
+// Empty for now: no sheet needs it.
 const UNCOUNTED_SHEETS = [];
 
 // tabPrefix: start of the tab name. firstNumber: the old name ("Sheet1", "Sheet31", ...)

@@ -1,6 +1,5 @@
 /**
- * The products of a sheet carried at once into the later sheets of its chain that lack them (the
- * owner, 2026-10-28: Tos/2026/11 and Tos/2026/12 held about 145 of October's 290 products).
+ * The products of a sheet carried at once into the later sheets of its chain that lack them.
  *
  * The hourly sync (year-sync.gs runSync) carries only what it saw added or removed since its last
  * look ("_sync"): a product a later sheet never had stays missing there for good, and its count does

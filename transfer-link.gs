@@ -13,11 +13,11 @@
  *     no number is written (the owner, 2026-10-24: the counts were made, only not typed in, so the
  *     script takes nothing off). Only from 2026/10/31 on (TRANSFER_HINT_FROM). It is worked out
  *     again on every run, so it goes once the counts or a typed transfer agree.
- *   - Until 2026-10-24 such a product got a pink transfer added ("тооллогоор тааруулсан +n"), and
- *     a negative balance too ("хасах үлдэгдлээр тааруулсан +n"). Every run takes such an added part
+ *   - Older versions added a pink transfer for such a product ("тооллогоор тааруулсан +n", and
+ *     "хасах үлдэгдлээр тааруулсан +n" for a negative balance). Every run takes such an added part
  *     out again; removeCountMatches() takes them out of all the half-months at once. The half-months
- *     before 2026/4/15 keep theirs (TRANSFER_MATCHES_KEPT_UNTIL, the owner, 2026-10-24): a product
- *     with one there is left as it is.
+ *     before 2026/4/15 keep theirs (TRANSFER_MATCHES_KEPT_UNTIL): a product with one there is left
+ *     as it is.
  * A cell the receipt OCR wrote (its note has "OCR:", or since 2026-10-25 the photo's link
  * "Зураг: https://drive.google.com/file/d/...") is never changed; it counts as typed.
  * A number typed over a copy counts as typed (the copy's note keeps the copied number, and
@@ -142,9 +142,9 @@ function mirrorShopTransfers() {
   withScriptLock(() => Logger.log('%s\n%s', modeLabel(), runTransferLinkAll(currentBook(), { hint: false }).join('\n')));
 }
 
-// Run by hand once (the owner, 2026-10-24): the parts an earlier version added to the transfers
-// ("тооллогоор тааруулсан +n", "хасах үлдэгдлээр тааруулсан +n") come out of every shop sheet of
-// the year; nothing else of the link is done.
+// Run by hand once: the parts an older version added to the transfers ("тооллогоор тааруулсан +n",
+// "хасах үлдэгдлээр тааруулсан +n") come out of every shop sheet of the year; nothing else of the
+// link is done.
 function removeCountMatches() {
   withScriptLock(() => Logger.log('%s\n%s', modeLabel(), runRemoveCountMatches(currentBook()).join('\n')));
 }

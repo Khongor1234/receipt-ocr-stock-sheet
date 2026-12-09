@@ -115,14 +115,14 @@ const DIVIDER_WHITE = '#ffffff';
 // The mismatch red was #f4c7c3, too close to a category band (#f4cccc): the OCR moves to #e6b8af,
 // the old one is kept until its cells are recoloured.
 const DIVIDER_OCR_COLORS = ['#ffe599', '#ff99dd', '#d9ead3', '#c9daf8', '#e6b8af', '#f4c7c3'];
-// A count left empty and filled with the sheet's balance by hand (2026-10-22, My home 8/31-9/30,
-// note "Тооллого бичигдээгүй байсан") was greyed. Dropped 2026-10-24 (the owner: the counts were
-// made, only not typed in): the grey goes from the count column, even where it was approved.
+// A count left empty and filled with the sheet's balance by hand (note "Тооллого бичигдээгүй
+// байсан") used to be greyed. That grey is no longer used: it goes from the count column, even
+// where it was approved.
 const DIVIDER_COUNT_FILLED_COLOR = '#d0e0e3';
 // The transfer link between the shops (transfer-link.gs) colours the transfers it writes pink and
 // the ones the two shops disagree on a darker pink. Kept as they are, like the OCR's colours.
-// The violet-pink #d5a6bd marked the transfers it once added for a negative balance (dropped
-// 2026-10-24); kept so that its last cells go back to the column's colour. A hint (a count short in
+// The violet-pink #d5a6bd marked the transfers it once added for a negative balance (no longer
+// used); kept so that its last cells go back to the column's colour. A hint (a count short in
 // one shop and over in the other, no number written) is lavender #d9d2e9.
 const DIVIDER_TRANSFER_COLORS = ['#f8bbd0', '#f06292', '#d5a6bd', '#d9d2e9'];
 const DIVIDER_KEPT_COLORS = [...DIVIDER_OCR_COLORS, ...DIVIDER_TRANSFER_COLORS];
@@ -698,7 +698,7 @@ function reconcileSheet(sheet) {
 }
 
 // Apps Script writes the values but no note or colour into a row a filter hides (seen on the
-// sheets with "Зөвхөн буруу": the transfers 2026-10-22, this colour tidy-up 2026-10-24), so the
+// sheets with "Зөвхөн буруу"), so the
 // filter is taken off while writing and put back with the same criteria. Also used by
 // transfer-link.gs.
 function withFilterLifted(sheet, write) {
