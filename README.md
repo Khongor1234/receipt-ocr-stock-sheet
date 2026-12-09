@@ -10,6 +10,12 @@ and every written cell keeps a link back to its receipt line.
 - Portfolio, with videos of the live system: https://khongor-portfolio.vercel.app/
 - 日本語の説明は下にあります。
 
+<p align="center">
+  <img src="docs/review-sheet.png" alt="The review sheet of one day: the photographed delivery slip on the left, the products the AI read, and the Зөв (correct) / Буруу checkboxes" width="100%">
+</p>
+<p align="center"><sub>The daily review sheet (the real system): the photographed slip on the left, the lines the AI read next to it,
+and the checkbox my mother ticks. Green = checked, and each row links back to the stock workbook.</sub></p>
+
 ## How it works
 
 ```
@@ -67,7 +73,7 @@ My home and Тосгон (a warehouse workbook, whose own scripts are not in thi
 ## About this copy
 
 This is a cleaned copy of a private repository, published with my family's consent: spreadsheet and folder IDs are
-placeholders, account addresses are made up, and no business data (stock sheets, prices, receipts) is included.
+placeholders, account addresses are made up, and no business data (stock sheets, prices) is included. The one screenshot above shows five product lines of a single day and the photo of one handwritten slip, shown with my family's consent.
 All rights reserved; please ask before reusing the code.
 
 ---
@@ -88,5 +94,7 @@ Gemini が品名・数量・日付を読み取り、約580品目の商品マス�
 
 ポートフォリオ（実際の画面の動画つき）: https://khongor-portfolio.vercel.app/
 
+実際の確認シート（左が撮影した伝票、右がAIの読み取り結果と、母が押すチェックボックス）は、上の画像のとおりです。
+
 このリポジトリは非公開リポジトリから家族の了承を得て公開したものです。スプレッドシートやフォルダのIDは置き換え、
-アカウントのアドレスは架空のものにし、在庫表・価格・レシートなどの業務データは含めていません。
+アカウントのアドレスは架空のものにし、在庫表・価格などの業務データは含めていません。冒頭の画面写真は、ある1日の5行と手書き伝票1枚だけで、家族の了承を得て載せています。
