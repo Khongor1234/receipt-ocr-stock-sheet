@@ -9,6 +9,7 @@ and every written cell keeps a link back to its receipt line.
 
 - Portfolio, with videos of the live system: https://khongor-portfolio.vercel.app/
 - 日本語の説明は下にあります。
+- How it grew, version by version / 変更履歴: [CHANGELOG.md](CHANGELOG.md)
 
 <p align="center">
   <img src="docs/review-sheet.png" alt="The review sheet of one day: the photographed delivery slip on the left, the products the AI read, and the Зөв (correct) / Буруу checkboxes" width="100%">
